@@ -539,9 +539,7 @@ function SpecTile({ label, value, color }: { label: string; value?: string; colo
   const colors = theme.vars ? theme.vars.palette : theme.palette;
 
   return (
-    <Box
-      sx={{ px: 1.5, py: 1, borderRadius: 2, backgroundColor: colors.tableHeader.bg, minWidth: 0 }}
-    >
+    <Box sx={{ px: 1.5, py: 1, borderRadius: 2, backgroundColor: colors.tableHeader.bg, minWidth: 0 }}>
       <Typography variant="caption" color="text.secondary">
         {label}
       </Typography>
@@ -648,7 +646,7 @@ export default function AssetDetailsView({
             {asset.imageUri ? (
               <Box
                 component="img"
-                src={`https://localhost:7274${asset.imageUri}`}
+                src={`${import.meta.env.VITE_API_URL || ''}${asset.imageUri}`}
                 alt={asset.assetTypeName}
                 sx={{
                   width: '100%',
@@ -704,9 +702,7 @@ export default function AssetDetailsView({
           >
             <Avatar
               sx={{
-                backgroundColor: currentAssignment
-                  ? colors.assetStatus.inUse.bg
-                  : 'background.paper',
+                backgroundColor: currentAssignment ? colors.assetStatus.inUse.bg : 'background.paper',
                 color: currentAssignment ? colors.assetStatus.inUse.color : 'text.secondary',
               }}
             >

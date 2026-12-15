@@ -402,7 +402,7 @@ export default function AssignTicketModal({
                       {ticket.assetImageUri ? (
                         <Box
                           component="img"
-                          src={`https://localhost:7274${ticket.assetImageUri}`}
+                          src={`${import.meta.env.VITE_API_URL || ''}${ticket.assetImageUri}`}
                           alt={ticket.assetTypeName}
                           sx={(theme) => ({
                             width: '100%',
