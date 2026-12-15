@@ -1,0 +1,57 @@
+# ========== General ==========
+*.log
+.DS_Store
+Thumbs.db
+
+# ========== .NET / Backend ==========
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+publish/
+appsettings.*.local.json
+appsettings.Local.json
+
+# ========== Node / Frontend ==========
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# ========== Environment & Secrets (مهم جداً) ==========
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# ========== IDE ==========
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ========== Backend extra folders/files (not part of source code) ==========
+Back-End Web/Data Base/
+Back-End Web/Requerments/
+Back-End Web/Maddad.zip
+
+# ========== Frontend extra folders (not part of source code) ==========
+Front-End Web/Maddad Flow/
+
+# ========== Windows junk ==========
+desktop.ini
+ 
+# ========== Database files ==========
+*.bak
+*.mdf
+*.ldf
+*.bacpac
+
+# ========== Uploaded files (user data) ==========
+ 
+Back-End Web/Maddad/wwwroot/uploads/
