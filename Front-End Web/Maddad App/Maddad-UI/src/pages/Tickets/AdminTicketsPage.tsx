@@ -170,7 +170,7 @@ export default function AdminTicketsPage() {
       />
       <AssignTicketModal
         open={openAssignModal}
-        ticket={selectedTicketObj}
+        ticket={selectedTicketObj ?? null}
         onClose={() => {
           setOpenAssignModal(false);
         }}

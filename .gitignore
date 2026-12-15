@@ -55,3 +55,5 @@ desktop.ini
 # ========== Uploaded files (user data) ==========
  
 Back-End Web/Maddad/wwwroot/uploads/
+appsettings.Production.json
+*.publishSettings

@@ -8,8 +8,10 @@ let store: Store;
 export const injectStore = (_store: Store) => {
   store = _store;
 };
+const API_BASE = import.meta.env.VITE_API_URL || '';
+
 export const api = axios.create({
-  baseURL: `${import.meta.env.VITE_API_URL}/api/`,
+  baseURL: `${API_BASE}/api/`,
   headers: {
     'Content-Type': 'application/json',
   },
@@ -85,7 +87,7 @@ api.interceptors.response.use(
           throw new Error('No refresh token or username available');
         }
 
-        const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/Auth/refresh`, {
+        const response = await axios.post(`${API_BASE}/api/Auth/refresh`, {
           UserName: userName,
           RefreshToken: refreshToken,
         });

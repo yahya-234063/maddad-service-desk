@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "http://maddad-api.flyasp.net/api/:path*"
+    },
+    {
+      "source": "/images/:path*",
+      "destination": "http://maddad-api.flyasp.net/images/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
